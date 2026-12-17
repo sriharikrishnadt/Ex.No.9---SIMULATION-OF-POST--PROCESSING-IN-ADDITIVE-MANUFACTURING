@@ -1,6 +1,6 @@
 # Ex.No.  - SIMULATION OF POST PROCESSING IN ADDITIVE MANUFACTURING
 
-### DATE: 
+### DATE: 15/11/2026
 
 ## AIM: 
 ### To simulate the post processing of 3d printed parts via support Removal, UV Curing & Heat Treatment.
@@ -31,8 +31,6 @@
 ### 4.	When the first part is selected then it will open in the blank space in the left side of the screen.
 ### 5.	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the part to be selected.
 
-## OUTPUT :
-
 ## Support Removal Process
 ![1234_1](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/772fb2a3-62b2-4654-8777-d06c89da300e)
 ![1234_2](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/54ddd8f1-cf4e-4812-9573-129f16839b59)
@@ -47,8 +45,20 @@
 
 ## Output:
 
-### Name:
-### Register Number:
+![Screenshot 2025-05-02 111126](https://github.com/user-attachments/assets/20c38643-57c7-45b7-891a-8c66530a55a6)
+
+
+![Screenshot 2025-05-02 111356](https://github.com/user-attachments/assets/1997f802-58d3-4f46-b618-86547f20beb8)
+
+
+
+![Screenshot 2025-05-02 111454](https://github.com/user-attachments/assets/7dc6f33f-f443-4431-bf77-efaa5dbeffea)
+
+
+
+
+### Name: SRI HARI KRISHNA D T
+### Register Number: 212224240160
 
 ## Result: 
 ### Thus the simulation on the Postprocessing in additive manufacturing is completed.
